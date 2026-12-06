@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TypeMaster</string>
+    <string name="title_activity_main">TypeMaster</string>
+    <string name="package_name">app.typemaster.mobile</string>
+    <string name="custom_url_scheme">app.typemaster.mobile</string>
+</resources>

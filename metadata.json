@@ -1,0 +1,6 @@
+{
+  "name": "TypeMaster",
+  "description": "Progressive typing education platform for laptop keyboards and mobile thumbs with adaptive drills, tactile audio synthesis, and offline cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
